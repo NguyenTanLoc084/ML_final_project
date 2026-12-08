@@ -1,0 +1,162 @@
+{
+  "42": {
+    "Logistic Regression": {
+      "clf__C": 1.0,
+      "clf__l1_ratio": 1.0
+    },
+    "kNN": {
+      "clf__n_neighbors": 151,
+      "clf__weights": "uniform"
+    },
+    "Decision Tree": {
+      "clf__criterion": "gini",
+      "clf__max_depth": 7,
+      "clf__min_samples_leaf": 100
+    },
+    "Gaussian NB": {
+      "clf__var_smoothing": 0.1
+    },
+    "AdaBoost": {
+      "clf__learning_rate": 0.5,
+      "clf__n_estimators": 300
+    },
+    "Gradient Boosting": {
+      "clf__learning_rate": 0.05,
+      "clf__max_depth": 2,
+      "clf__n_estimators": 300
+    },
+    "Random Forest": {
+      "clf__max_depth": null,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 20
+    }
+  },
+  "7": {
+    "Logistic Regression": {
+      "clf__C": 10.0,
+      "clf__l1_ratio": 1.0
+    },
+    "kNN": {
+      "clf__n_neighbors": 151,
+      "clf__weights": "distance"
+    },
+    "Decision Tree": {
+      "clf__criterion": "entropy",
+      "clf__max_depth": 7,
+      "clf__min_samples_leaf": 100
+    },
+    "Gaussian NB": {
+      "clf__var_smoothing": 0.1
+    },
+    "AdaBoost": {
+      "clf__learning_rate": 0.1,
+      "clf__n_estimators": 300
+    },
+    "Gradient Boosting": {
+      "clf__learning_rate": 0.1,
+      "clf__max_depth": 2,
+      "clf__n_estimators": 300
+    },
+    "Random Forest": {
+      "clf__max_depth": 8,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 5
+    }
+  },
+  "123": {
+    "Logistic Regression": {
+      "clf__C": 10.0,
+      "clf__l1_ratio": 0.0
+    },
+    "kNN": {
+      "clf__n_neighbors": 151,
+      "clf__weights": "distance"
+    },
+    "Decision Tree": {
+      "clf__criterion": "entropy",
+      "clf__max_depth": 5,
+      "clf__min_samples_leaf": 100
+    },
+    "Gaussian NB": {
+      "clf__var_smoothing": 0.1
+    },
+    "AdaBoost": {
+      "clf__learning_rate": 0.1,
+      "clf__n_estimators": 300
+    },
+    "Gradient Boosting": {
+      "clf__learning_rate": 0.1,
+      "clf__max_depth": 2,
+      "clf__n_estimators": 150
+    },
+    "Random Forest": {
+      "clf__max_depth": 14,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 20
+    }
+  },
+  "2024": {
+    "Logistic Regression": {
+      "clf__C": 1.0,
+      "clf__l1_ratio": 1.0
+    },
+    "kNN": {
+      "clf__n_neighbors": 151,
+      "clf__weights": "distance"
+    },
+    "Decision Tree": {
+      "clf__criterion": "gini",
+      "clf__max_depth": 10,
+      "clf__min_samples_leaf": 100
+    },
+    "Gaussian NB": {
+      "clf__var_smoothing": 0.1
+    },
+    "AdaBoost": {
+      "clf__learning_rate": 0.1,
+      "clf__n_estimators": 300
+    },
+    "Gradient Boosting": {
+      "clf__learning_rate": 0.05,
+      "clf__max_depth": 3,
+      "clf__n_estimators": 300
+    },
+    "Random Forest": {
+      "clf__max_depth": 14,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 20
+    }
+  },
+  "31": {
+    "Logistic Regression": {
+      "clf__C": 10.0,
+      "clf__l1_ratio": 0.0
+    },
+    "kNN": {
+      "clf__n_neighbors": 151,
+      "clf__weights": "distance"
+    },
+    "Decision Tree": {
+      "clf__criterion": "gini",
+      "clf__max_depth": 7,
+      "clf__min_samples_leaf": 100
+    },
+    "Gaussian NB": {
+      "clf__var_smoothing": 0.1
+    },
+    "AdaBoost": {
+      "clf__learning_rate": 0.1,
+      "clf__n_estimators": 300
+    },
+    "Gradient Boosting": {
+      "clf__learning_rate": 0.05,
+      "clf__max_depth": 2,
+      "clf__n_estimators": 300
+    },
+    "Random Forest": {
+      "clf__max_depth": 14,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 20
+    }
+  }
+}

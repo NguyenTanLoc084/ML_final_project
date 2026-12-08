@@ -1,0 +1,179 @@
+{
+  "model": "Gradient Boosting",
+  "strategy": "none",
+  "hyper_parameters": {
+    "clf__learning_rate": "0.05",
+    "clf__max_depth": "2",
+    "clf__n_estimators": "300"
+  },
+  "threshold": 0.18,
+  "bayes_threshold": 0.16666666666666666,
+  "cost_fn": 5.0,
+  "cost_fp": 1.0,
+  "risk_bands": {
+    "low_medium_cut": 0.03970138373169822,
+    "medium_high_cut": 0.18,
+    "rule": "High: p >= cost-optimal threshold chosen on validation (0.18); Low: p < the 50th percentile of validation scores (0.040); Medium otherwise",
+    "observed": {
+      "val_Low": {
+        "share": 0.5,
+        "default_rate": 0.024333333333333332,
+        "n": 3000
+      },
+      "val_Medium": {
+        "share": 0.3566666666666667,
+        "default_rate": 0.08364485981308412,
+        "n": 2140
+      },
+      "val_High": {
+        "share": 0.14333333333333334,
+        "default_rate": 0.4069767441860465,
+        "n": 860
+      },
+      "test_Low": {
+        "share": 0.49783333333333335,
+        "default_rate": 0.01774355540676264,
+        "n": 2987
+      },
+      "test_Medium": {
+        "share": 0.36033333333333334,
+        "default_rate": 0.07770582793709528,
+        "n": 2162
+      },
+      "test_High": {
+        "share": 0.14183333333333334,
+        "default_rate": 0.44770857814336074,
+        "n": 851
+      }
+    }
+  },
+  "limit_policy": {
+    "base": "min(1.5 x monthly_income, 50) million VND",
+    "multipliers": {
+      "Low": 1.0,
+      "Medium": 0.5,
+      "High": 0.0
+    },
+    "note": "illustrative heuristic, not an expected-profit optimisation"
+  },
+  "features": [
+    "age",
+    "occupation",
+    "city_tier",
+    "num_dependents",
+    "monthly_income",
+    "account_age_months",
+    "num_orders_6m",
+    "credit_limit",
+    "total_outstanding",
+    "debt_to_income",
+    "credit_utilization",
+    "num_late_payments_6m",
+    "avg_days_late",
+    "long_tenor_ratio",
+    "phone_changes_12m",
+    "night_activity_ratio",
+    "autodebit_failures_6m",
+    "noise_uniform",
+    "noise_normal"
+  ],
+  "categorical": [
+    "occupation"
+  ],
+  "occupations": [
+    "student",
+    "office_worker",
+    "manual_worker",
+    "freelancer",
+    "business_owner",
+    "unemployed"
+  ],
+  "feature_medians": {
+    "age": 29.0,
+    "city_tier": 2.0,
+    "num_dependents": 0.0,
+    "monthly_income": 13.05,
+    "account_age_months": 14.0,
+    "num_orders_6m": 4.0,
+    "credit_limit": 17.0,
+    "total_outstanding": 7.56,
+    "debt_to_income": 0.407,
+    "credit_utilization": 0.5081,
+    "num_late_payments_6m": 0.0,
+    "avg_days_late": 0.0,
+    "long_tenor_ratio": 0.3425,
+    "phone_changes_12m": 0.0,
+    "night_activity_ratio": 0.0791,
+    "autodebit_failures_6m": 0.0,
+    "noise_uniform": 0.49505,
+    "noise_normal": -0.0001
+  },
+  "validation_metrics": {
+    "roc_auc": 0.8339082765980756,
+    "pr_auc": 0.5032176103143128,
+    "precision": 0.4069767441860465,
+    "recall": 0.5813953488372093,
+    "f1": 0.478796169630643,
+    "ks": 0.5307490531130639,
+    "log_loss": 0.24035001799507677,
+    "brier": 0.06729404995613442,
+    "mean_p": 0.10061810100388623,
+    "threshold": 0.18,
+    "cost": 1770.0,
+    "cost_per_customer": 0.295,
+    "tn": 4888.0,
+    "fp": 510.0,
+    "fn": 252.0,
+    "tp": 350.0
+  },
+  "test_metrics": {
+    "roc_auc": 0.861057651474214,
+    "pr_auc": 0.5668037343171424,
+    "precision": 0.44770857814336074,
+    "recall": 0.632890365448505,
+    "f1": 0.5244322092222987,
+    "ks": 0.5671209590361387,
+    "log_loss": 0.22262026783974465,
+    "brier": 0.06203793994742123,
+    "mean_p": 0.10224580131145254,
+    "threshold": 0.18,
+    "cost": 1575.0,
+    "cost_per_customer": 0.2625,
+    "tn": 4928.0,
+    "fp": 470.0,
+    "fn": 221.0,
+    "tp": 381.0
+  },
+  "test_metrics_5seeds_mean": {
+    "roc_auc": 0.860568175243938,
+    "pr_auc": 0.5561477523979631,
+    "precision": 0.41270081684085547,
+    "recall": 0.6445182724252492,
+    "f1": 0.5023214054085317,
+    "ks": 0.5686831224558375,
+    "log_loss": 0.22450304041207764,
+    "brier": 0.06276027677307938,
+    "mean_p": 0.1021332701760294,
+    "threshold": 0.16,
+    "cost": 1627.0,
+    "cost_per_customer": 0.27116666666666667,
+    "tn": 4841.0,
+    "fp": 557.0,
+    "fn": 214.0,
+    "tp": 388.0
+  },
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    31
+  ],
+  "data": {
+    "rows": 30000,
+    "default_rate": 0.10036666666666667,
+    "simulated": true,
+    "generator": "gen_data.py (seed 42)"
+  },
+  "created": "2026-12-05 18:41:56"
+}

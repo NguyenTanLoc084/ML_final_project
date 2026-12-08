@@ -1,0 +1,17 @@
+[
+  {"round": 1, "change": "Initial DGP: noise sd 1.0, late-payment intercept -1.55, utilization discipline weight -0.55, interaction weight 0.25",
+   "hgb_auc": 0.891, "lr_auc": 0.894, "max_single_auc": 0.780, "p_late": 0.317,
+   "verdict": "Fail: leakage test (utilization AUC 0.780 >= 0.78), task too easy, late share too high"},
+  {"round": 2, "change": "Noise sd 1.0 -> 1.5, late intercept -1.55 -> -1.95, utilization discipline weight -0.55 -> -0.45",
+   "hgb_auc": 0.853, "lr_auc": 0.857, "max_single_auc": 0.753, "p_late": 0.230,
+   "verdict": "Pass ranges, but interactions too weak (linear model beats boosting)"},
+  {"round": 3, "change": "Interaction weights 0.25 -> 0.40, noise sd 1.5 -> 1.6",
+   "hgb_auc": 0.864, "lr_auc": 0.861, "max_single_auc": 0.757, "p_late": 0.230,
+   "verdict": "Pass, kept checking margin to the upper AUC bound"},
+  {"round": 4, "change": "Noise sd 1.6 -> 1.75",
+   "hgb_auc": 0.876, "lr_auc": 0.871, "max_single_auc": 0.752, "p_late": 0.230,
+   "verdict": "Too close to the 0.88 upper bound; split-to-split variation could exceed it"},
+  {"round": 5, "change": "Noise sd 1.75 -> 2.1 (final)",
+   "hgb_auc": 0.842, "lr_auc": 0.842, "max_single_auc": 0.741, "p_late": 0.230,
+   "verdict": "Final: all data tests pass, quick-check AUC in the middle of 0.78-0.88"}
+]

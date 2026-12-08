@@ -1,0 +1,31 @@
+{
+  "dataset": "UCI Default of Credit Card Clients (Taiwan, Yeh & Lien 2009)",
+  "rows": 30000,
+  "features": 23,
+  "default_rate": 0.2212,
+  "selected_model": "Random Forest",
+  "selected_strategy": "Không xử lý (None)",
+  "threshold": 0.17,
+  "cost_reduction_pct": 27.1,
+  "test_metrics": {
+    "roc_auc": 0.7756137609132358,
+    "pr_auc": 0.5556703235399638,
+    "accuracy": 0.663,
+    "precision": 0.36921339856981555,
+    "recall": 0.7392614920874152,
+    "f1": 0.4924698795180723,
+    "ks": 0.4292202105087976,
+    "log_loss": 0.4317369576058386,
+    "brier": 0.13544609868225227,
+    "mean_p": 0.22127713051300368,
+    "threshold": 0.17,
+    "cost": 3406.0,
+    "cost_per_customer": 0.5676666666666667,
+    "tn": 2997,
+    "fp": 1676,
+    "fn": 346,
+    "tp": 981
+  },
+  "test_roc_auc_multi": "0.775 ± 0.002",
+  "runtime_min": 45.38
+}
